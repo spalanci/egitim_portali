@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Atölye 34",
+    "slug": "atolye34-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "atolye34",
+    "splash": {
+      "backgroundColor": "#f5f1ea"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.atolye34.mobile"
+    },
+    "android": {
+      "package": "com.atolye34.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#f5f1ea"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+
+
+1. frontend arayüzünün kodlanması: 
+Bir eğitim portalının frontend arayüzünün 
+kodlanması için örnek bir proje olacaktır.
+Genel menü ve içerik yapısı:
+- Eğitmen
+- Öğrenci Başvuru Formu
+- Öğrenci Değerlendirme Mesajları
+- Ders - Duyurular
+- Ders Gün ve Saatleri
+- Eğitimlerden Görseller
+- Talep-Şikayet-İletişim formu
+- Yasal bilgiler ve formlar
+- Sosyal medya linkleri
+
+projenin frontend arayüzünü vite+react+type script ile kodlayarak tamamla.
+
+2. veritabanı modelinin oluşturulması:
+mariadb üzerinde import edilecek şekilde bu proje için gerekli olan tüm tabloları indexleri ve örnek veri içerikleri ile olacak şekilde veritabanı modelini oluştur ve db.sql dosyasına yaz.
+
+3. api katmanı üzerinden dbye erişim
+.env dosyasındaki erişim bilgileri kullanılarak bir api katmanı oluştur ve tüm tabloların verisini bu api katmanı üzerinden çekilecek şekilde kodu güncelle. api kısmı hata verirse defaultta bazı bilgilerin gösterilmesi için de detayları koda ekle.
+
+4. backend (admin portalı) kısmının api üzerinden çalışması:
+frontend arayüzünde üst menüye Admin menüsü ekle. 
+Admin menüsü ile erişilen portal arayüzünde tüm veritabanı 
+ve içeriği için güncelleme yapılan formlar ve menü yapılarına 
+erişim olsun. admin paneli olarak backend kısmı için api 
+üzerinden dbye erişim sağlayacak ve tüm tablo içeriklerinin 
+güncellenmesi için gerekli menü ve form yapısı için kodlama yap. 
+Analiz ve Rapor menüsünü ilave edip örnek viewlar üzerinden 
+bazı rapor içeriklerinin görüntülenmesini sağla.
+
+5. mobil versiyonun kodlanması:
+projenin mobil versiyonunun expo üzerinde çalışacak şekilde kodlanması
+ve mobile dizinine kaydedilmesini sağla
+
+6. projenin dockerize bir şekilde docker üzerinde çalıştırılması
+Dockerfile ve docker-compose.yml dosyalarının oluşturularak dockerize bir şekilde çalışması için gerekli kodlamayı yap
+egitim-portali isminde docker içinde run et
+
+7. githubda bir repoda projenin yayınlanması
+
+
+
+Genel menü ve içerik yapısı:
+- Eğitmen
+- Öğrenci
+- Ödemeler / Faturalar
+- Ders
+- Ders - Ödev 
+- Ders - İçerik
+- Ders - Eğitmen
+- Ders - Öğrenci
+- Ders - Öğrenci - Sınav Notu
+- Ders - Öğrenci - Sertifika
+- Ders - Yoklama / Devam Takibi
+- Ders - Duyurular
+- Ders Gün ve Saatleri
+- Başvurular
+- Talep-Şikayetler
+- Kullanıcılar
+- Raporlar ve İstatistikler

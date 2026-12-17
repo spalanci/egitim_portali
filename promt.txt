@@ -41,6 +41,7 @@ Dockerfile ve docker-compose.yml dosyalarının oluşturularak dockerize bir şe
 egitim-portali isminde docker içinde run et
 
 7. githubda bir repoda projenin yayınlanması
+proje kodlarıyla githubda bir repoya push edilir.
 
 
 
